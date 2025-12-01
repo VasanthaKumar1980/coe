@@ -1,0 +1,274 @@
+
+#continear{
+    width: 80%;
+    height:1100px ;
+    background-color:white;
+    margin: auto;
+}
+#header{
+    background-color:white;
+    width:100%;
+    height: 120px;
+}
+#header img 
+{
+    margin-left: 100px;
+    margin-top: 10px;
+}
+.logo{
+    margin-right: 15px;
+}
+#hr{
+    width: 100%;
+    height: 3px;
+    background-color: rgb(58, 167, 167);
+}
+#block1{
+    width: 90%;
+    height: 250px;
+    background-color: rgb(58, 167, 167);
+    margin-left: 65px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+#words{
+    color: white;
+    text-align: center;
+    font-size: xx-large;
+    position: relative;
+    top: 100px;
+    line-height: 5px;
+}
+#block2{
+    width: 65% ;
+    height: 350px;
+    background-color:white;
+    margin-left: 65px;
+}
+#form1{
+    width: 45%;
+    height:325px ;
+    background-color: #474442;
+    margin-left: 2.5%;
+    position: relative;
+    top:10px ;
+    border-radius: 5px;
+}
+#form1 p {
+    color:rgb(58, 167, 167) ;
+    margin-left: 20px;
+    position: relative;
+    top:20px;
+    font-size: larger;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#play1 {
+    color: white;
+    position: relative;
+    top: 20px;
+    margin-left: 64px;
+    font-size: medium;
+}
+#fa{
+    color:rgb(58, 167, 167) ;
+    position: relative;
+    top: 20px;
+    margin-left: px;
+    font-size: medium;
+    text-decoration: underline;
+}
+.fa{
+    color:rgb(58, 167, 167) ;
+    position: relative;
+    top: 20px;
+    margin-left: 2px;
+    font-size: medium;
+    text-decoration: underline;
+}
+#input{
+    margin-left: 180px;
+    width: 40%;
+    height: 15px;
+}#play2{
+    color: white;
+    position: relative;
+    top: 20px;
+    margin-left: 105px;
+    font-size: medium;
+}
+#play3{
+    color: white;
+    position: relative;
+    top: 20px;
+    margin-left: 10px;
+    font-size: medium;
+}
+#captcha1{
+    width: 200px;
+margin-left: 70px;
+margin-top: 20px;
+}
+#fpassword{
+    color: white;
+    position: relative;
+    top: 20px;
+    margin-left: 40px;
+    font-size: medium;
+}
+#login1{
+    margin-left: 270px;
+    width: 60px;
+    height: 30px;
+position: relative;    
+bottom: 20px ;
+background-color:rgb(58, 167, 167) ;
+border-radius: 5px;
+}
+
+#form2{
+    width: 45%;
+    height:325px ;
+    background-color: #474442;
+    float: right;
+    position: relative;
+    bottom: 325px;
+    margin-right: 2.5%;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+#form2 p {
+    color:rgb(58, 167, 167) ;
+    margin-left: 20px;
+    position: relative;
+    top:5px;
+    font-size: larger;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#play11 {
+    color: white;
+    position: relative;
+    top: 5px;
+    margin-left: 64px;
+    font-size: medium;
+}
+#fa1{
+    color:rgb(58, 167, 167) ;
+    position: relative;
+    top: 5px;
+    margin-left: px;
+    font-size: medium;
+    text-decoration: underline;
+}
+.fa1{
+    color:rgb(58, 167, 167) ;
+    position: relative;
+    top: 5px;
+    margin-left: 3px;
+    font-size: small;
+    text-decoration: underline;
+}
+#input1{
+    margin-left: 180px;
+    width: 40%;
+    height: 15px;
+    position: relative;
+    bottom: 15px;
+}#play12{
+    color: white;
+    position: relative;
+    top: 5px;
+    margin-left: 80px;
+    font-size: medium;
+}
+#play13{
+    color: white;
+    position: relative;
+    top:5px;
+    margin-left: 10px;
+    font-size: medium;
+}
+#captcha2{
+    width: 200px;
+margin-left: 70px;
+margin-top: 5px;
+}
+#fpassword1{
+    color: white;
+    position: relative;
+    top: 15px;
+    margin-left: 40px;
+    font-size: medium;
+}
+#login2{
+    margin-left: 270px;
+    width: 60px;
+    height: 30px;
+position: relative;    
+bottom: 25px ;
+background-color:rgb(58, 167, 167) ;
+border-radius: 5px;
+}
+#play14{
+    position: relative;
+    bottom: 10px;
+    margin-left: 60px;
+    color: white;
+}
+#block3{
+    width: 25.5%;
+    height: 600px;
+    background-color: white;
+    margin-left: 70%;
+    position: relative;
+    bottom: 340px;
+    border: solid  2px;
+    border-radius: 5px;
+}
+#notice{
+    font-size: medium;
+    position: relative;
+    bottom: 325px;
+    display: inline-block;
+}
+#space{
+    width:auto;
+    height: 20px;
+    background-color:rgb(58, 167, 167);
+}
+#block31{
+    width:auto;
+    height:580px ;
+}
+#footer{
+    width:auto;
+    height: 60px;
+    background-color:rgb(58, 167, 167);
+    position: relative;
+    bottom: 300px;
+    border-radius: 5px;
+}
+#disclaimer{
+ position: relative;
+ top: 25px;
+ margin-left: 10px;
+}
+#designer{
+    position: relative;
+    bottom: 28px;
+    margin-left: 430px;
+}
+#designer1{
+    position: relative;
+    bottom: 45px;
+    text-align: center;
+}
+#rights{
+    margin-left: 1000px;
+    position: relative;
+    bottom: 105px;
+}
+#owned{
+    margin-left: 935px;
+    position: relative;
+    bottom: 120px;
+}
